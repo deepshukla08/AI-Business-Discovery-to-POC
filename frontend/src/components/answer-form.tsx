@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Cites from "@/components/cites";
+import CopyQuestions from "@/components/copy-questions";
 import { GAP_STYLE } from "@/lib/labels";
 import type { Chunk, Gap } from "@/lib/types";
 
@@ -37,6 +38,7 @@ export default function AnswerForm({
           The brief is written. Nothing below it has been designed yet, because a proposal built
           on guesses is how projects get rebuilt. Answer what you know and continue.
         </p>
+        <CopyQuestions gaps={gaps} />
       </section>
 
       <ol className="space-y-3">

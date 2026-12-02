@@ -1,5 +1,6 @@
 "use client";
 
+import CopyQuestions from "@/components/copy-questions";
 import Cites from "@/components/cites";
 import { GAP_STYLE } from "@/lib/labels";
 import type { Brief, Chunk, Cited, Gap } from "@/lib/types";
@@ -66,6 +67,7 @@ export default function BriefView({
             {gaps.length} open question{gaps.length === 1 ? "" : "s"}. Quoting the work before
             these are answered means guessing.
           </p>
+          <CopyQuestions gaps={gaps} />
           <ul className="mt-4 space-y-4">
             {gaps.map((gap, i) => {
               const kind = GAP_STYLE[gap.kind] ?? GAP_STYLE.never_discussed;
