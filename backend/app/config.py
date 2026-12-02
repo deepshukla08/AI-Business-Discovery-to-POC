@@ -39,7 +39,7 @@ GEMINI_EMBED_FALLBACK = "gemini-embedding-001"
 GEMINI_FALLBACKS = [
     "gemini-3.6-flash",
     "gemini-3.5-flash",
-    "gemini-3-flash-preview",
+    # "gemini-3-flash-preview" removed: Google retired it (404 NOT_FOUND), which stopped the chain before the lite models.
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
 ]
