@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# The frontend has its own src/lib (TypeScript); the Python "lib/" rule above must not hide it.
+!frontend/src/lib/
