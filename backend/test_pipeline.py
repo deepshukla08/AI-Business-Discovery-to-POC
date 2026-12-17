@@ -51,14 +51,14 @@ def check_merger():
     # and the fallback path, for when embeddings are unavailable
     llm.embed = lambda texts: None
     try:
-        _check_merger_groups(merge, fallback=True)
+        _check_merger_groups(merge)
         print("merger      groups on embeddings, falls back to word overlap when they fail")
     finally:
         llm.embed = original
         assert merger.SAME_MEANING == 0.85, "threshold changed without re-measuring"
 
 
-def _check_merger_groups(merge, fallback: bool = False):
+def _check_merger_groups(merge):
 
     findings = [
         # the same problem, described differently, in three separate files
@@ -264,7 +264,6 @@ def check_human_in_the_loop():
 
 def check_resume():
     """A run killed halfway must resume, not repay the calls it already made."""
-    from app.agents import merger
     from app.graph.pipeline import pipeline, unfinished
 
     thread = "resume-check"

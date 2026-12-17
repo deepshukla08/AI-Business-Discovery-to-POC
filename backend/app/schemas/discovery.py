@@ -39,10 +39,6 @@ class Insight(BaseModel):
     cites: list[str]
     sources: list[str]
 
-    @property
-    def corroboration(self) -> int:
-        return len(self.sources)
-
 
 class Cited(BaseModel):
     """A statement in the brief, with the chunks that back it."""
