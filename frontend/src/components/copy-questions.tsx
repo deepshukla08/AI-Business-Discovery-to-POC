@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { Gap } from "@/lib/types";
 
 /** Client-ready text: the questions only. Internal notes (why it matters, sources) are deliberately left out. */
-export function questionsMessage(gaps: Gap[]): string {
+function questionsMessage(gaps: Gap[]): string {
   return [
     "Hi,",
     "",

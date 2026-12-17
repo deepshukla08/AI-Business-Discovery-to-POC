@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 /** What each stage is called in language a consultant would use, not node names. */
-export const STEPS: { doing: string; done: string }[] = [
+const STEPS: { doing: string; done: string }[] = [
   { doing: "Reading your files", done: "Read your files" },
   { doing: "Understanding each source", done: "Understood each source" },
   { doing: "Matching up what repeats", done: "Matched up what repeats" },
